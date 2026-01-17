@@ -1,0 +1,272 @@
+[
+  {
+    "id": 1,
+    "category": "CODING",
+    "type": "QUAD_TAP",
+    "question": "Which of these is NOT a valid Python data type?",
+    "options": ["List", "Dictionary", "Array", "Tuple"],
+    "answer": "Array",
+    "explanation": "Python has Lists, but 'Array' is not a built-in primitive type."
+  },
+  {
+    "id": 2,
+    "category": "CODING",
+    "type": "BINARY",
+    "question": "`console.log(0.1 + 0.2 == 0.3)` returns `true` in JavaScript.",
+    "options": ["True", "False"],
+    "answer": "False",
+    "explanation": "It returns false due to floating point arithmetic."
+  },
+  {
+    "id": 3,
+    "category": "CODING",
+    "type": "QUAD_TAP",
+    "question": "What is the Big O complexity of accessing an array element by index?",
+    "options": ["O(n)", "O(1)", "O(log n)", "O(n^2)"],
+    "answer": "O(1)",
+    "explanation": "Array access is constant time."
+  },
+  {
+    "id": 4,
+    "category": "CODING",
+    "type": "BINARY",
+    "question": "In Git, `git pull` is a combination of `git fetch` and `git merge`.",
+    "options": ["True", "False"],
+    "answer": "True",
+    "explanation": "It fetches changes and immediately attempts to merge them."
+  },
+  {
+    "id": 5,
+    "category": "CODING",
+    "type": "QUAD_TAP",
+    "question": "What does HTTP stand for?",
+    "options": ["HyperText Transfer Protocol", "High Tech Transfer Port", "HyperText Transmission Process", "Hybrid Text Transport Protocol"],
+    "answer": "HyperText Transfer Protocol",
+    "explanation": "The foundation of data communication on the WWW."
+  },
+  {
+    "id": 6,
+    "category": "CODING",
+    "type": "BINARY",
+    "question": "HTML is a programming language.",
+    "options": ["True", "False"],
+    "answer": "False",
+    "explanation": "It is a markup language."
+  },
+  {
+    "id": 7,
+    "category": "POP_CULTURE",
+    "type": "QUAD_TAP",
+    "question": "Decode the Movie: 🦖🏝️🧬",
+    "options": ["Godzilla", "Jurassic Park", "King Kong", "Land Before Time"],
+    "answer": "Jurassic Park",
+    "explanation": "Dinosaurs + Island + DNA Helix."
+  },
+  {
+    "id": 8,
+    "category": "POP_CULTURE",
+    "type": "QUAD_TAP",
+    "question": "Decode the Movie: 👦🍫🏭🎫",
+    "options": ["Candy Man", "Elf", "Charlie and the Chocolate Factory", "Matilda"],
+    "answer": "Charlie and the Chocolate Factory",
+    "explanation": "Boy + Chocolate + Factory + Golden Ticket."
+  },
+  {
+    "id": 9,
+    "category": "POP_CULTURE",
+    "type": "BINARY",
+    "question": "Elon Musk tweeted: 'I am selling this song about NFTs as an NFT'.",
+    "options": ["Real", "Fake"],
+    "answer": "Real",
+    "explanation": "He actually did tweet this in March 2021."
+  },
+  {
+    "id": 10,
+    "category": "POP_CULTURE",
+    "type": "QUAD_TAP",
+    "question": "Which Avenger does NOT have a superhuman serum or genetic alteration?",
+    "options": ["Captain America", "Hulk", "Spider-Man", "Iron Man"],
+    "answer": "Iron Man",
+    "explanation": "Tony Stark uses technology, not biology."
+  },
+  {
+    "id": 11,
+    "category": "POP_CULTURE",
+    "type": "QUAD_TAP",
+    "question": "Who played Jack Dawson in Titanic?",
+    "options": ["Brad Pitt", "Johnny Depp", "Leonardo DiCaprio", "Tom Cruise"],
+    "answer": "Leonardo DiCaprio",
+    "explanation": "The King of the World!"
+  },
+  {
+    "id": 12,
+    "category": "POP_CULTURE",
+    "type": "QUAD_TAP",
+    "question": "Decode the Movie: 👻🚫",
+    "options": ["Casper", "Ghostbusters", "Poltergeist", "The Sixth Sense"],
+    "answer": "Ghostbusters",
+    "explanation": "Ghost + Stop Sign/No Symbol."
+  },
+  {
+    "id": 13,
+    "category": "SCIENCE",
+    "type": "QUAD_TAP",
+    "question": "What is the powerhouse of the cell?",
+    "options": ["Nucleus", "Ribosome", "Mitochondria", "Golgi Apparatus"],
+    "answer": "Mitochondria",
+    "explanation": "Memest biological fact ever."
+  },
+  {
+    "id": 14,
+    "category": "SCIENCE",
+    "type": "BINARY",
+    "question": "The sun is a star.",
+    "options": ["True", "False"],
+    "answer": "True",
+    "explanation": "It is a G-type main-sequence star."
+  },
+  {
+    "id": 15,
+    "category": "SCIENCE",
+    "type": "DRAG_DROP",
+    "question": "Order the planets from the Sun (Closest to Farthest)",
+    "options": ["Mars", "Earth", "Venus", "Mercury"],
+    "answer": ["Mercury", "Venus", "Earth", "Mars"],
+    "explanation": "My Very Educated Mother..."
+  },
+  {
+    "id": 16,
+    "category": "SCIENCE",
+    "type": "QUAD_TAP",
+    "question": "What is the chemical symbol for Gold?",
+    "options": ["Au", "Ag", "Fe", "Cu"],
+    "answer": "Au",
+    "explanation": "from Latin: Aurum."
+  },
+  {
+    "id": 17,
+    "category": "SCIENCE",
+    "type": "BINARY",
+    "question": "Water expands when it freezes.",
+    "options": ["True", "False"],
+    "answer": "True",
+    "explanation": "Ice is less dense than liquid water."
+  },
+  {
+    "id": 18,
+    "category": "SCIENCE",
+    "type": "QUAD_TAP",
+    "question": "Which of these is NOT a state of matter?",
+    "options": ["Solid", "Liquid", "Gas", "Energy"],
+    "answer": "Energy",
+    "explanation": "Energy is a property, Plasma is the 4th state."
+  },
+  {
+    "id": 19,
+    "category": "CODING",
+    "type": "QUAD_TAP",
+    "question": "Which company developed TypeScript?",
+    "options": ["Google", "Facebook", "Microsoft", "Apple"],
+    "answer": "Microsoft",
+    "explanation": "It is a superset of JavaScript."
+  },
+  {
+    "id": 20,
+    "category": "CODING",
+    "type": "BINARY",
+    "question": "CSS stands for 'Computer Style Sheets'.",
+    "options": ["True", "False"],
+    "answer": "False",
+    "explanation": "Cascading Style Sheets."
+  },
+  {
+    "id": 21,
+    "category": "SCIENCE",
+    "type": "QUAD_TAP",
+    "question": "What is the hardest natural substance on Earth?",
+    "options": ["Gold", "Iron", "Diamond", "Platinum"],
+    "answer": "Diamond",
+    "explanation": "It ranks 10 on the Mohs scale."
+  },
+  {
+    "id": 22,
+    "category": "POP_CULTURE",
+    "type": "QUAD_TAP",
+    "question": "Who is the author of 'Harry Potter'?",
+    "options": ["J.R.R. Tolkien", "J.K. Rowling", "George R.R. Martin", "Stephen King"],
+    "answer": "J.K. Rowling",
+    "explanation": "The Boy Who Lived."
+  },
+  {
+    "id": 23,
+    "category": "SCIENCE",
+    "type": "QUAD_TAP",
+    "question": "How many bones are in the adult human body?",
+    "options": ["206", "205", "201", "300"],
+    "answer": "206",
+    "explanation": "Babies are born with ~270."
+  },
+  {
+    "id": 24,
+    "category": "POP_CULTURE",
+    "type": "QUAD_TAP",
+    "question": "Which show features 'Winter is Coming'?",
+    "options": ["Breaking Bad", "Game of Thrones", "The Witcher", "Vikings"],
+    "answer": "Game of Thrones",
+    "explanation": "House Stark motto."
+  },
+  {
+    "id": 25,
+    "category": "CODING",
+    "type": "QUAD_TAP",
+    "question": "What is the result of '2' + 2 in JavaScript?",
+    "options": ["4", "'22'", "NaN", "Error"],
+    "answer": "'22'",
+    "explanation": "String concatenation wins."
+  },
+  {
+    "id": 26,
+    "category": "SCIENCE",
+    "type": "BINARY",
+    "question": "Light travels faster than sound.",
+    "options": ["True", "False"],
+    "answer": "True",
+    "explanation": "Thunder vs Lightning."
+  },
+  {
+    "id": 27,
+    "category": "CODING",
+    "type": "DRAG_DROP",
+    "question": "Order these storage units (Small to Large)",
+    "options": ["GB", "KB", "MB", "TB"],
+    "answer": ["KB", "MB", "GB", "TB"],
+    "explanation": "1024 multiplier."
+  },
+  {
+    "id": 28,
+    "category": "POP_CULTURE",
+    "type": "BINARY",
+    "question": "Mickey Mouse was the first Disney character.",
+    "options": ["True", "False"],
+    "answer": "False",
+    "explanation": "Oswald the Lucky Rabbit came first."
+  },
+  {
+    "id": 29,
+    "category": "SCIENCE",
+    "type": "QUAD_TAP",
+    "question": "Which planet is known as the Red Planet?",
+    "options": ["Venus", "Mars", "Jupiter", "Saturn"],
+    "answer": "Mars",
+    "explanation": "Due to iron oxide."
+  },
+  {
+    "id": 30,
+    "category": "CODING",
+    "type": "BINARY",
+    "question": "Python is a compiled language.",
+    "options": ["True", "False"],
+    "answer": "False",
+    "explanation": "It is interpreted."
+  }
+]

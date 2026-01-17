@@ -1,0 +1,50 @@
+@import 'tailwindcss';
+
+@theme {
+  --color-rumble-orange: #ff4500;
+  --color-rumble-gold: #ffd700;
+  --color-rumble-black: #000000;
+  --animate-squish: squish 0.1s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+@layer utilities {
+  .squish-btn {
+    @apply transition-transform duration-100 active:scale-95 hover:scale-105 cursor-pointer select-none;
+  }
+
+  .bubbly-container {
+    @apply border-4 border-black rounded-2xl shadow-[4px_4px_0px_0px_rgba(0,0,0,1)];
+  }
+
+  .bubbly-text {
+    @apply font-black tracking-tight drop-shadow-[2px_2px_0px_rgba(0,0,0,1)];
+  }
+}
+
+@keyframes squish {
+  0% {
+    transform: scale(1);
+  }
+  50% {
+    transform: scale(0.95);
+  }
+  100% {
+    transform: scale(1);
+  }
+}
+
+body {
+  font-family:
+    system-ui,
+    -apple-system,
+    BlinkMacSystemFont,
+    'Segoe UI',
+    Roboto,
+    Oxygen,
+    Ubuntu,
+    Cantarell,
+    'Open Sans',
+    'Helvetica Neue',
+    sans-serif;
+  background-color: #f0f4f8;
+}
